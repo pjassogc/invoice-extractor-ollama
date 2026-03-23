@@ -79,3 +79,4 @@ if __name__ == "__main__":
     factura = extract_invoice(IMAGE_PATH)
     print("\n--- Datos extraídos ---")
     print(factura.model_dump_json(indent=2))
+    
